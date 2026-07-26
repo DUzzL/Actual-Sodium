@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "actual_sodium",
+	"version": "${version}",
+	"name": "Actual Sodium",
+	"description": "Players react to water like actual sodium.",
+	"authors": [
+		"DUzzL"
+	],
+	"license": "CC0",
+	"icon": "assets/actual_sodium/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.actualsodium.ActualSodium"
+		]
+	},
+	"mixins": [
+		"actual_sodium.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
