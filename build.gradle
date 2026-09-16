@@ -34,6 +34,15 @@ dependencies {
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
 
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = 'actual_sodium_test'
+		enableGameTests = true
+		enableClientGameTests = false
+	}
+}
+
 processResources {
 	def version = project.version
 	inputs.property "version", version
